@@ -1,0 +1,13 @@
+CLASS 6 | INDIVIDUAL LEARNING NOTES
+Class date: 5 September 2026
+Redesigning the workflow before automating it
+I understood from this class that improving a process does not always mean automating every existing step. Sometimes the process itself needs to be redesigned. If a workflow contains unnecessary approvals, repeated data entry or manual hand-offs, adding AI may only make the inefficient process run faster.
+The cooking example illustrated how work can be prepared in advance so that the final task becomes easier. The print-sign-scan example showed that a digital approval process may solve a problem more simply than AI. This helped me remember to consider process change and conventional automation before selecting an AI solution.
+The class also stressed the importance of defining the right target. A model can perform well against a technical measure while failing to solve the business problem. For example, a forecast is useful only if it helps the organisation make the right quantity available at the right place and time.
+Data quality and data responsibility were important parts of the discussion. Missing, outdated or selectively recorded data can create misleading results. I also need to consider consent, purpose, retention and deletion before using information for a new purpose. Data should not be collected simply because it might be useful one day.
+In an automotive programme workflow, I would map the current monthly risk-review process first and remove avoidable steps. Then I would decide where rules, analytics or AI can help. I would preserve the original project information and record human corrections. Success should mean a more useful and efficient review, not a higher count of AI-generated flags.
+My reflection
+I can apply this learning by first understanding the real user problem, then choosing a practical solution and defining how its value and risks will be measured. In my automotive work, I want to use AI thoughtfully—as support for better decisions, not as a replacement for accountable programme leadership.
+
+Manisha Mohanty  |  BITS ID: 2025mb26196  |  Course: Management of AI Products
+

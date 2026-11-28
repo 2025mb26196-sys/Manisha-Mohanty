@@ -1,0 +1,13 @@
+CLASS 8 | INDIVIDUAL LEARNING NOTES
+Class date: 3 October 2026
+Building for uncertainty and change
+My main takeaway from this class is that an AI product must be designed to handle change. An external model provider may change its service, routing or performance, and the same prompt may not always produce the same quality. A successful demonstration therefore does not guarantee dependable production behaviour.
+The discussion about an agent stopping part-way through a task showed why output quality must be monitored, not only system availability. A service can be online while still producing incomplete or poor results. Teams should test representative use cases and have a safe way to recover when the AI component fails.
+I also learned to distinguish between a prototype, a pilot and an MVP. A prototype is a low-cost way to test an assumption. A pilot puts the workflow in front of real users under controlled conditions. An MVP should deliver enough value to be used, even if some steps are still manual. Any manual work should be disclosed rather than hidden behind a claim of full automation.
+The class made me think about decision gates. Before moving from one stage to another, the team should define what evidence is needed and whether the next step is to proceed, revise, pause or stop. The product should also be specific about its user and workflow rather than trying to serve every possible customer.
+For an automotive risk-review product, I would begin with one defined user group and one recurring review process. I would record model and prompt versions, define quality thresholds and retain a manual fallback. High-impact risk decisions should stay with authorised people.
+My reflection
+I can apply this learning by first understanding the real user problem, then choosing a practical solution and defining how its value and risks will be measured. In my automotive work, I want to use AI thoughtfully—as support for better decisions, not as a replacement for accountable programme leadership.
+
+Manisha Mohanty  |  BITS ID: 2025mb26196  |  Course: Management of AI Products
+

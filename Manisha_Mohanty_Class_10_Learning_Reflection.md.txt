@@ -1,0 +1,13 @@
+CLASS 10 | INDIVIDUAL LEARNING NOTES
+Class date: 17 October 2026
+Scaling without breaking the product promise
+I used to associate scaling mainly with handling more users or adding infrastructure. This class showed me that scaling an AI product means keeping the customer promise dependable while usage increases. Quality, response time, cost, data freshness and operational support all matter.
+The class compared product and project economics. A project may have a known customer and defined delivery effort. A product must recover its development and operating costs across a wider customer base. If every new customer requires a separate custom solution, the business may be operating more like a service than a scalable product.
+I also understood that technical uptime is not the same as delivering the customer promise. A ride-hailing application may be available, but the customer expects a suitable cab to arrive. Similarly, users may prefer a predictable response time over a faster average that sometimes becomes extremely slow.
+The model-size discussion showed that the most powerful model is not always required. Rules or smaller models may handle routine classification, while a stronger model can be reserved for complex reasoning. Caching, routing and usage limits can reduce cost, but they must not damage privacy or output quality.
+For my automotive risk-review idea, I would define acceptable ranges for quality, response time and cost per reviewed register. I would track useful findings, human workload, provider cost and severe unsupported outputs. My takeaway is that growth is only healthy when trust and economics remain sustainable.
+My reflection
+I can apply this learning by first understanding the real user problem, then choosing a practical solution and defining how its value and risks will be measured. In my automotive work, I want to use AI thoughtfully—as support for better decisions, not as a replacement for accountable programme leadership.
+
+Manisha Mohanty  |  BITS ID: 2025mb26196  |  Course: Management of AI Products
+

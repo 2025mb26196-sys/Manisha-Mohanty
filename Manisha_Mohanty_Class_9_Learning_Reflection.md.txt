@@ -1,0 +1,13 @@
+CLASS 9 | INDIVIDUAL LEARNING NOTES
+Class date: 10 October 2026
+Measuring business impact, not accuracy alone
+This class helped me understand that model accuracy by itself cannot tell us whether a product is successful. The cost of different errors can be very different. A false approval in lending may create a much larger loss than a missed opportunity, while in another workflow the balance may be different.
+The loan example made the importance of an economic payoff matrix clear. The Product Manager should consider the benefit and cost of all outcomes, including correct and incorrect decisions. The right balance between precision and recall depends on the consequences of the decision, not on a universal rule.
+The discussion of unusual and extreme failures also stayed with me. Average performance can hide a rare event that causes serious harm. Product evaluation should include credible worst cases, cascading effects and the organisation’s ability to absorb a failure.
+I also learned that metrics can encourage the wrong behaviour. If people are rewarded for the number of defects they report, they may focus on counting defects rather than preventing them. A small set of balanced measures is more useful than one misleading KPI or a large dashboard that nobody can act on.
+For my project, I would measure useful risk findings, incorrect duplicate suggestions, changed-meaning incidents, missed concerns, time saved and human correction effort. Any fabricated project fact or material change to the meaning of a risk should be treated seriously, even if the average result looks good.
+My reflection
+I can apply this learning by first understanding the real user problem, then choosing a practical solution and defining how its value and risks will be measured. In my automotive work, I want to use AI thoughtfully—as support for better decisions, not as a replacement for accountable programme leadership.
+
+Manisha Mohanty  |  BITS ID: 2025mb26196  |  Course: Management of AI Products
+

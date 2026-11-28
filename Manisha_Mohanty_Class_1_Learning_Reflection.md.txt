@@ -1,0 +1,13 @@
+CLASS 1 | INDIVIDUAL LEARNING NOTES
+Class date: 25 July 2026
+Seeing product management as ownership
+I came into this class with a project-management mindset. In automotive programmes, I usually focus on deliverables, milestones, cost, quality and coordination between functions. This class helped me see that product management starts one step earlier: understanding which customer problem is worth solving and being responsible for the value created.
+The idea of the Product Manager being the “CEO of the product” stood out. I do not take it to mean that the Product Manager controls every department. I understand it as ownership of the direction and outcome, while working through people who have different expertise. The cricket-captain example made the accountability clear: leadership means accepting responsibility when things do not go as planned, not only taking credit for success.
+The database example also challenged my thinking. The most advanced technical option may not be the best business choice if it is difficult to maintain or depends on a rare skill. I connected this with automotive development, where a solution must remain supportable through validation, production and later changes. Decisions need to balance technical quality with cost, skills, continuity and risk.
+I also learned to distinguish three uses of AI: using AI to help build a product, using it to support product-management work, and embedding AI as a customer-facing product capability. Each use has a different purpose and risk. AI should support the work, but it should not replace my judgement or accountability.
+Going forward, I want to start with the customer problem, expected outcome and assumptions before discussing features or technology. I also want to measure whether a product continues to deliver value after launch. A release is not the end of product ownership; improvement, replacement or retirement may all be necessary.
+My reflection
+I want to bring this way of thinking into my work and studies. My experience has taught me how important execution is; this course is helping me connect execution with customer value, product choices and responsible use of technology.
+
+Manisha Mohanty  |  BITS ID: 2025mb26196  |  Course: Management of AI Products
+

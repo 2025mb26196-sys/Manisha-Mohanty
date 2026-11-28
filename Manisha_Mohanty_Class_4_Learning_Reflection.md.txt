@@ -1,0 +1,13 @@
+CLASS 4 | INDIVIDUAL LEARNING NOTES
+Class date: 22 August 2026
+Designing for decisions, not demonstrations
+My main learning is that an AI product should support a real decision and its consequences. It is not enough to show that a model can produce an answer. The team needs to know what evidence supports the output, what is uncertain, what action may follow and who remains responsible.
+The discussion about common evaluation rubrics was useful. A shared rubric can make reviews more consistent, but it does not remove human judgement or bias. It should make the criteria visible and help people explain differences in their assessments.
+The insurance-claim example showed how a poorly chosen metric can create harmful behaviour. If a team is rewarded only for reducing claim payments, it may reject more claims and damage customer trust. I took away that measures must reflect the real product outcome and should be balanced so that improving one number does not create a worse result elsewhere.
+I also reflected on customer switching costs and workflow compatibility. A product may be technically better but difficult to adopt if users must retrain, change established processes or risk losing data. Product teams should test the actual user workflow instead of assuming that customers will adapt easily.
+For my automotive use case, AI should be able to suggest, explain and prepare information, but it should not silently take over high-impact programme decisions. I would preserve the source risk statement, the reason for any alert, the evidence and the human response. I would also monitor false alerts and unsupported suggestions, not simply count how many risks the system flags.
+My reflection
+I can apply this learning by first understanding the real user problem, then choosing a practical solution and defining how its value and risks will be measured. In my automotive work, I want to use AI thoughtfully—as support for better decisions, not as a replacement for accountable programme leadership.
+
+Manisha Mohanty  |  BITS ID: 2025mb26196  |  Course: Management of AI Products
+

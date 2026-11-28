@@ -1,0 +1,13 @@
+CLASS 3 | INDIVIDUAL LEARNING NOTES
+Class date: 22 August 2026
+Choosing AI only when it adds value
+This class made me question whether AI is actually needed for a problem. It is easy to start with an exciting technology and then search for a use case. I now think the better approach is to understand the user’s job and existing process first, then compare simpler options such as rules, search, analytics or automation with machine learning and generative AI.
+The nuclear-powered pencil sharpener example made the point memorable. A technically impressive solution can still be wasteful if a simple tool already does the job. I would not add AI just to make a product sound modern. It should improve a customer outcome in a measurable way.
+The agricultural-advisory example showed that an answer can be technically correct but still not useful. The recommendation must arrive at the right time, suit the user’s location and circumstances, and be understandable and affordable. This reminded me that customer context and the time available to act are part of product quality.
+I also learned that social legitimacy and safety should be considered before model performance alone. A low-probability error may be unacceptable if the possible harm is severe. Human review must have a real purpose: the team needs to define who makes the decision, what evidence they see and when escalation is required.
+For an automotive programme-risk workflow, I would use simple rules to identify missing owners, dates or mandatory information. AI may help identify related or poorly expressed risks and draft questions for review. Project Managers and authorised risk owners should retain decisions about probability, impact, mitigation and escalation. The product should be judged by better decisions, not by how much AI it contains.
+My reflection
+I can apply this learning by first understanding the real user problem, then choosing a practical solution and defining how its value and risks will be measured. In my automotive work, I want to use AI thoughtfully—as support for better decisions, not as a replacement for accountable programme leadership.
+
+Manisha Mohanty  |  BITS ID: 2025mb26196  |  Course: Management of AI Products
+

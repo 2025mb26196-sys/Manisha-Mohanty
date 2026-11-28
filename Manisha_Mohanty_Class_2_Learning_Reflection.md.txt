@@ -1,0 +1,13 @@
+CLASS 2 | INDIVIDUAL LEARNING NOTES
+Class date: 1 August 2026
+Managing the product as a learning cycle
+The key idea I took from this class is that product development is not a straight line. A team may discover a need, define it, build and launch a solution, but new evidence can require changes at any point. The Product Manager should be willing to change direction when the evidence changes. Protecting customer value is more important than protecting the original idea.
+The house-construction example helped me understand when to make decisions. Structural choices need to be settled early because changing them later is expensive, while smaller choices can wait. In product work, I would apply the same thinking: decide important architecture and stakeholder commitments early, but keep reversible details open until there is enough information.
+I found the idea of being a trustee of the organisation’s time, money and resources particularly relevant. A decision should not be based only on personal preference. It needs clear assumptions, an owner and an expected result. Documents such as requirements, user stories, acceptance criteria, roadmaps and decision records help a team carry the reasoning through design, development, testing and support.
+The class also helped me separate a project from a product. A project may be delivered for one known customer, while a product should solve a repeatable problem for a defined group of customers. The buyer and user may also be different, so both perspectives need to be considered.
+In my work, I would use prototypes and beta feedback to test assumptions before committing to a full solution. I would also make sure requirements are traceable across the workflow, data, AI behaviour, user interface and testing. My takeaway is that product management is disciplined learning, supported by clear decisions and accountability.
+My reflection
+I can apply this learning by first understanding the real user problem, then choosing a practical solution and defining how its value and risks will be measured. In my automotive work, I want to use AI thoughtfully—as support for better decisions, not as a replacement for accountable programme leadership.
+
+Manisha Mohanty  |  BITS ID: 2025mb26196  |  Course: Management of AI Products
+

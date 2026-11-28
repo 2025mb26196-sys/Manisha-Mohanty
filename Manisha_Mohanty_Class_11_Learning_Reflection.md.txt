@@ -1,0 +1,13 @@
+CLASS 11 | INDIVIDUAL LEARNING NOTES
+Class date: 24 October 2026
+Making responsible AI part of product design
+This class made me see that responsible AI cannot be handled by adding a general ethics paragraph at the end of a report. Fairness, privacy, transparency and accountability need to be connected to the actual user, data and decision in the product.
+The examples of bias showed how limited or unrepresentative data can lead to unfair outcomes even without deliberate intent. A Product Manager needs to ask who may be disadvantaged, how that effect can be detected and what a user can do when the system is wrong. Monitoring should look at meaningful user groups and complaints, not only overall averages.
+The privacy discussion also made me more careful about collecting information. Before asking for a data field, I should be able to explain why it is needed. Consent, purpose, access, retention and deletion should be clear. Collecting extra information without a defined need creates unnecessary risk.
+I also learned that testing should include misuse and unusual situations, not just normal use. AI can misinterpret an image or generate unsupported information. Approved sources and retrieval can reduce hallucinations, but the product still needs a way to say it does not know or to escalate a case.
+For my project, I would avoid inferring sensitive employee characteristics or judging people based on writing style. The system should preserve evidence, show uncertainty and let an authorised person review consequential findings. Responsible AI becomes real only when it changes how the product works.
+My reflection
+I can apply this learning by first understanding the real user problem, then choosing a practical solution and defining how its value and risks will be measured. In my automotive work, I want to use AI thoughtfully—as support for better decisions, not as a replacement for accountable programme leadership.
+
+Manisha Mohanty  |  BITS ID: 2025mb26196  |  Course: Management of AI Products
+

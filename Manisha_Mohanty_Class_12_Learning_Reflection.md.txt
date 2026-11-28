@@ -1,0 +1,15 @@
+CLASS 12 | INDIVIDUAL LEARNING NOTES
+Class date: 31 October 2026
+Turning an idea into a buildable product definition
+This class helped me understand that a product document should be clear enough for another team to build from it. Words such as “accurate,” “easy to use” or “faster” can mean different things to different people. Requirements should describe the expected result in measurable terms and state how it will be checked.
+The workflow diagram was another useful learning. It should show what the user, system, AI component and human reviewer do at each stage. This makes it easier to see where rules are used, where AI output is uncertain and where human approval is required. A workflow can also expose missing steps before development begins.
+I also learned not to confuse a project plan with a product roadmap. The project plan explains the work needed to deliver the first version. The roadmap describes how the product may develop over time. The first release needs detailed planning, while later versions can remain hypotheses that will be tested.
+The commercial discussion connected customer value with product cost. A product should be designed around what the customer is willing to pay and the cost required to deliver the promised outcome. Charging for usage or API calls is easy to measure, but customers may care more about the result they receive. Outcome-based pricing can align incentives, although it also places more delivery risk on the provider.
+For an automotive programme-risk product, I would document the workflow, user roles, measurable success criteria, AI boundaries and human approvals. I would also estimate model usage, support and review costs. My takeaway is that requirements, architecture, metrics and pricing need to fit together; a clear product definition reduces confusion for both business and engineering teams.
+My reflection
+I can apply this learning by first understanding the real user problem, then choosing a practical solution and defining how its value and risks will be measured. In my automotive work, I want to use AI thoughtfully—as support for better decisions, not as a replacement for accountable programme leadership.
+
+AI-use disclosure – please review before submission
+These notes were rewritten and organised with assistance from ChatGPT using the class notes supplied as reference material. Please review every reflection, add any personal examples or questions from your own class experience, and ensure this disclosure matches your institution’s requirements before submitting.
+Manisha Mohanty  |  BITS ID: 2025mb26196  |  Course: Management of AI Products
+

@@ -1,0 +1,13 @@
+CLASS 5 | INDIVIDUAL LEARNING NOTES
+Class date: 29 August 2026
+Starting with the customer’s job
+This class reinforced that customers do not buy AI for its own sake. They pay for a job to be completed more effectively, with less effort, lower cost or better results. A feature is valuable only when the customer can feel the difference.
+The ceiling-fan advertisement example reminded me that a familiar feature does not become special just because it is marketed as new. I see a similar risk in AI products: attaching an AI label to ordinary automation may attract attention briefly, but it will not create lasting trust if the workflow does not improve.
+The idea that customers want to finish their task and move on was another useful point. More screen time is not necessarily a sign of value. The frequency and importance of a task should also justify the investment. A rarely performed activity may be better handled through a controlled update than through an elaborate automated interface.
+I found the build, buy and API discussion relevant to product planning. A team should own the capabilities that create its competitive advantage, while using external services where they provide speed or specialist capability. However, external services bring dependencies involving cost, availability and quality.
+For an automotive risk-review product, the customer job is to prepare a dependable review, not to use a chatbot. Rules can validate required fields, AI can help identify related risks or draft challenge questions, and a human should make the consequential decisions. The product should show evidence and uncertainty rather than presenting every suggestion as fact.
+My reflection
+I can apply this learning by first understanding the real user problem, then choosing a practical solution and defining how its value and risks will be measured. In my automotive work, I want to use AI thoughtfully—as support for better decisions, not as a replacement for accountable programme leadership.
+
+Manisha Mohanty  |  BITS ID: 2025mb26196  |  Course: Management of AI Products
+

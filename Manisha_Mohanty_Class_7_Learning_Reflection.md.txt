@@ -1,0 +1,13 @@
+CLASS 7 | INDIVIDUAL LEARNING NOTES
+Class date: 12 September 2026
+Staying close to customers and operations
+The class reminded me that a Product Manager should stay connected to real customer experiences, including complaints and support interactions. A product can look successful in a dashboard but still fail when a customer needs help. Listening to users after launch can reveal issues that planned reports do not capture.
+The electricity-distribution example changed the way I think about automation. Instead of only building a voice bot to handle complaints, the better opportunity may be to detect an outage early, organise the field response and inform customers before they need to call. The value comes from improving the whole workflow.
+I found the distinction between facts, inferences and recommendations important. A scheduled maintenance event may be confirmed information. A sudden change in usage may suggest an outage. Sending a field team is an action based on that evidence. The interface should not present an inference as a confirmed fact, especially when the information is uncertain.
+The class also connected product value with business economics. Preventing an operational issue may reduce costs and protect revenue, not just improve customer service. At the same time, the product needs a clear scope. Related problems should not all be added to the first release without a deliberate roadmap decision.
+For my programme-risk concept, I would support the complete review workflow rather than build only a writing assistant. The system can identify missing information and suggest possible concerns, but Project Managers should remain responsible for decisions. I would also plan for monitoring, manual fallback and post-launch support.
+My reflection
+I can apply this learning by first understanding the real user problem, then choosing a practical solution and defining how its value and risks will be measured. In my automotive work, I want to use AI thoughtfully—as support for better decisions, not as a replacement for accountable programme leadership.
+
+Manisha Mohanty  |  BITS ID: 2025mb26196  |  Course: Management of AI Products
+
